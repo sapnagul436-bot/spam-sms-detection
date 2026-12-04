@@ -1,0 +1,12 @@
+@'
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+data/processed_sms.csv
+data/*.zip
+'@ | Set-Content .gitignore
